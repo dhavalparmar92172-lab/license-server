@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 # 👉 Yaha tum expiry control karoge
 licenses = {
-    "ABC123": 1777573799  # 30 April 2026
+    "ABC123": 1776882599  # 30 April 2026
 }
 
 @app.route("/check")
